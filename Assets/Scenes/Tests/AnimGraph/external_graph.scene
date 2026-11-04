@@ -1,0 +1,1135 @@
+{
+  "__guid": "325a4042-0696-43dd-a79d-dcc314299ba3",
+  "GameObjects": [
+    {
+      "__guid": "78ca0edc-3c54-4cb4-8c06-ad7aa7f0254f",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Human - external action slot",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "910c09cc-722b-4137-93d6-6947935a4f4d",
+          "__enabled": true,
+          "Flags": 0,
+          "Animation": {
+            "Graph": "animgraph/showcase_human.ag",
+            "Parameters": {}
+          },
+          "AnimationGraph": null,
+          "BodyGroups": 16385,
+          "BoneMergeTarget": null,
+          "CreateAttachments": false,
+          "CreateBoneObjects": false,
+          "DeformationMode": "Normal",
+          "LodOverride": null,
+          "LowDetailAnimation": false,
+          "MaterialGroup": "default",
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": {
+            "Id": "318496b2-dea3-4b17-af27-b0657ee2ab94",
+            "Path": "models/citizen_human/human.vmdl"
+          },
+          "Morphs": {},
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Parameters": {},
+          "PlaybackRate": 1,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Sequence": {
+            "Name": null,
+            "Looping": true,
+            "Blending": false
+          },
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": true
+        },
+        {
+          "__type": "NpcActionPlayer",
+          "__guid": "3ace3f06-9bf3-421f-8ea7-159adcdd2666",
+          "__enabled": true,
+          "Flags": 0,
+          "ActionGraph": "animgraph/actions/wave.ag",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Renderer": {
+            "_type": "component",
+            "component_id": "910c09cc-722b-4137-93d6-6947935a4f4d",
+            "go": "78ca0edc-3c54-4cb4-8c06-ad7aa7f0254f",
+            "component_type": "SkinnedModelRenderer"
+          },
+          "ReturnToIdleOnCompletion": true
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "f314ec1b-86b5-4039-97a6-7168437fcf74",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Clothing - hoodie_black",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "clothing",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "c635b238-b3d5-4e86-abff-49285f82628d",
+              "__enabled": true,
+              "Flags": 0,
+              "Animation": {
+                "Graph": null,
+                "Parameters": {}
+              },
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "910c09cc-722b-4137-93d6-6947935a4f4d",
+                "go": "78ca0edc-3c54-4cb4-8c06-ad7aa7f0254f",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "DeformationMode": "Normal",
+              "LodOverride": null,
+              "LowDetailAnimation": false,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "5aeb30d5-2654-4c8b-8e3a-06fc1c633515",
+                "Path": "models/citizen_clothes/jacket/hoodie/models/hoodie_black_m_human.vmdl"
+              },
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {},
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "57aa2c39-5f35-40aa-b814-5d7a3807578c",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Clothing - jeans",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "clothing",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "7d2c4426-5658-45a1-b639-624a5fb5d6e9",
+              "__enabled": true,
+              "Flags": 0,
+              "Animation": {
+                "Graph": null,
+                "Parameters": {}
+              },
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "910c09cc-722b-4137-93d6-6947935a4f4d",
+                "go": "78ca0edc-3c54-4cb4-8c06-ad7aa7f0254f",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "DeformationMode": "Normal",
+              "LodOverride": null,
+              "LowDetailAnimation": false,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "ffd530b3-7e4d-4fb8-9aa7-15afa7e6b7bc",
+                "Path": "models/citizen_clothes/trousers/jeans/models/jeans_m_human.vmdl"
+              },
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {},
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "29a42a00-17a1-42f5-9cad-2b0e7e09c0ce",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Clothing - sneakers",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "clothing",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "bd58c27c-c44f-4b66-be98-1696867dbec3",
+              "__enabled": true,
+              "Flags": 0,
+              "Animation": {
+                "Graph": null,
+                "Parameters": {}
+              },
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "910c09cc-722b-4137-93d6-6947935a4f4d",
+                "go": "78ca0edc-3c54-4cb4-8c06-ad7aa7f0254f",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "DeformationMode": "Normal",
+              "LodOverride": null,
+              "LowDetailAnimation": false,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "21161e5e-ee0c-40d2-96ba-5c1bb90ae65f",
+                "Path": "models/citizen_clothes/shoes/sneakers/models/sneakers_m_human.vmdl"
+              },
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {},
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "52b68cc3-8222-4ddf-a00f-8a60e39c2d44",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Clothing - hair_shortscruffy_brown",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "clothing",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "a0382269-3bbf-4916-a872-39f98628b939",
+              "__enabled": true,
+              "Flags": 0,
+              "Animation": {
+                "Graph": null,
+                "Parameters": {}
+              },
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "910c09cc-722b-4137-93d6-6947935a4f4d",
+                "go": "78ca0edc-3c54-4cb4-8c06-ad7aa7f0254f",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "DeformationMode": "Normal",
+              "LodOverride": null,
+              "LowDetailAnimation": false,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": {
+                "Id": "bf9aac3d-0a47-43e6-bf40-32328c32726f",
+                "Path": "models/citizen_clothes/hair/hair_shortscruffy/models/hair_shortscruffy_m_human.vmdl"
+              },
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {},
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "0.64537,0.43481,0.32609,1",
+              "UseAnimGraph": true
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "b92d2620-3a4e-4e46-b541-5b1791138f09",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Showcase camera",
+      "Position": "255,0,104",
+      "Rotation": "-0.11897216,0,0.99289763,0",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "e09cc10d-7bb5-4566-bd8d-1c77769eb2f8",
+          "__enabled": true,
+          "Flags": 0,
+          "BackgroundColor": "0.025,0.04,0.065,1",
+          "ClearFlags": "All",
+          "EnablePostProcessing": true,
+          "FieldOfView": 57,
+          "FovAxis": "Horizontal",
+          "IsMainCamera": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Orthographic": false,
+          "OrthographicHeight": 1204,
+          "PostProcessAnchor": null,
+          "Priority": 1,
+          "RenderExcludeTags": "",
+          "RenderTags": "",
+          "RenderTexture": null,
+          "TargetEye": "None",
+          "Viewport": "0,0,1,1",
+          "ZFar": 10000,
+          "ZNear": 10
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "40b61e92-6125-41ce-9f4f-c9c41634d375",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Three graph buttons",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ScreenPanel",
+          "__guid": "a42ccc92-ccc7-4e8f-9ee0-4e9161e4a1ce",
+          "__enabled": true,
+          "Flags": 0,
+          "AutoScreenScale": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Opacity": 1,
+          "Scale": 1,
+          "ScaleStrategy": "ConsistentHeight",
+          "TargetCamera": null,
+          "Timing": "AfterPostProcess",
+          "ZIndex": 100
+        },
+        {
+          "__type": "Sandbox.ShowcaseHud",
+          "__guid": "882fa51c-b7f6-4de5-ad14-64df163e1001",
+          "__enabled": true,
+          "Flags": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Player": {
+            "_type": "component",
+            "component_id": "3ace3f06-9bf3-421f-8ea7-159adcdd2666",
+            "go": "78ca0edc-3c54-4cb4-8c06-ad7aa7f0254f",
+            "component_type": "NpcActionPlayer"
+          },
+          "Shadowboxing": "animgraph/shadowboxing.ag",
+          "Walk": "animgraph/actions/walk.ag",
+          "Wave": "animgraph/actions/wave.ag"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "17bbcd7f-ce5b-4f64-b831-996c84f6ddbf",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Room",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "a2dedd75-75c4-4884-bc53-6115001d55ab",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Floor",
+          "Position": "150,0,-4",
+          "Rotation": "0,0,0,1",
+          "Scale": "14,12,0.159999996",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "61bcc68a-9a7a-4e51-882b-672de421978e",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": {
+                "Id": "2101a75f-fc55-4c8a-9235-e233777a72c5",
+                "Path": "materials/dev/primary_white.vmat"
+              },
+              "Materials": null,
+              "Model": {
+                "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                "Path": "models/dev/box.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "0.055,0.065,0.08,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "ded90819-c73b-4e57-ab3b-b25a68e66018",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Back wall",
+          "Position": "-150,0,100",
+          "Rotation": "0,0,0,1",
+          "Scale": "0.159999996,12,4",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "82ba72c5-e339-4a7f-b50b-cc87afcfc119",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": {
+                "Id": "2101a75f-fc55-4c8a-9235-e233777a72c5",
+                "Path": "materials/dev/primary_white.vmat"
+              },
+              "Materials": null,
+              "Model": {
+                "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                "Path": "models/dev/box.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "0.085,0.095,0.115,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "4c2ccca2-2bf7-49a1-8102-8e00f8f7548d",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Left wall",
+          "Position": "150,-300,100",
+          "Rotation": "0,0,0,1",
+          "Scale": "12,0.159999996,4",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "917444fe-5edf-44a1-a7ad-a3eec8739d69",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": {
+                "Id": "2101a75f-fc55-4c8a-9235-e233777a72c5",
+                "Path": "materials/dev/primary_white.vmat"
+              },
+              "Materials": null,
+              "Model": {
+                "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                "Path": "models/dev/box.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "0.085,0.095,0.115,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "f0d05575-c5dd-41e3-8eea-55da73ff85fa",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Right wall",
+          "Position": "150,300,100",
+          "Rotation": "0,0,0,1",
+          "Scale": "12,0.159999996,4",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "cde867fb-10e8-4c8d-a0be-4ac4e07d47e5",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": {
+                "Id": "2101a75f-fc55-4c8a-9235-e233777a72c5",
+                "Path": "materials/dev/primary_white.vmat"
+              },
+              "Materials": null,
+              "Model": {
+                "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                "Path": "models/dev/box.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "0.085,0.095,0.115,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "542b72b8-fe0b-4981-af59-8d8188a797a0",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Front wall",
+          "Position": "450,0,100",
+          "Rotation": "0,0,0,1",
+          "Scale": "0.159999996,12,4",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "b5c03fab-d6b3-4173-9b9e-79b601df808f",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": {
+                "Id": "2101a75f-fc55-4c8a-9235-e233777a72c5",
+                "Path": "materials/dev/primary_white.vmat"
+              },
+              "Materials": null,
+              "Model": {
+                "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                "Path": "models/dev/box.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "0.085,0.095,0.115,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "483ba972-250f-448c-8269-e632ffa95b2f",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Ceiling",
+          "Position": "150,0,204",
+          "Rotation": "0,0,0,1",
+          "Scale": "14,12,0.159999996",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "97001157-f497-4d21-99d2-b55019ef2d95",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": {
+                "Id": "2101a75f-fc55-4c8a-9235-e233777a72c5",
+                "Path": "materials/dev/primary_white.vmat"
+              },
+              "Materials": null,
+              "Model": {
+                "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                "Path": "models/dev/box.vmdl"
+              },
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "0.085,0.095,0.115,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "b8743000-0303-4f36-b86f-94848a9c350e",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Orange spot",
+          "Position": "125,-100,175",
+          "Rotation": "-0.327053726,0.114724264,0.885138571,0.310489833",
+          "Scale": "1,1,1",
+          "Tags": "light_spot,light",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SpotLight",
+              "__guid": "0c47077a-e58d-4d1a-9cb6-1126805c0e0a",
+              "__enabled": true,
+              "Flags": 0,
+              "__version": 1,
+              "AnimationCurve": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "in": 0,
+                  "out": 0,
+                  "mode": "Mirrored"
+                },
+                {
+                  "x": 0.5,
+                  "y": 1,
+                  "in": 0,
+                  "out": 0,
+                  "mode": "Mirrored"
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "in": 0,
+                  "out": 0,
+                  "mode": "Mirrored"
+                }
+              ],
+              "AnimationDuration": 2,
+              "AnimationEnabled": false,
+              "AnimationGradient": {
+                "blend": "Linear",
+                "color": [
+                  {
+                    "t": 0.5,
+                    "c": "1,1,1,1"
+                  }
+                ],
+                "alpha": []
+              },
+              "AnimationPattern": "Flicker",
+              "AnimationSpeed": 1,
+              "AnimationTimeOffset": 0,
+              "Attenuation": 1,
+              "BakeLightIndex": -1,
+              "ConeInner": 30,
+              "ConeOuter": 65,
+              "Contribution": "Diffuse, Specular, Transmissive",
+              "Cookie": null,
+              "FogMode": "Enabled",
+              "FogStrength": 1,
+              "Intensity": 1,
+              "LightColor": "7,2.8,0.91,7",
+              "MixedShadows": false,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Radius": 550,
+              "ShadowBias": 0,
+              "ShadowHardness": 0,
+              "Shadows": true,
+              "Temperature": 6500
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "347803c8-934b-489d-a947-37237ce5ecee",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Blue spot",
+          "Position": "100,140,110",
+          "Rotation": "-0.175057471,-0.0900877044,0.871764839,-0.448625773",
+          "Scale": "1,1,1",
+          "Tags": "light_spot,light",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.SpotLight",
+              "__guid": "b6ccc089-191e-4887-ad7c-f15368b619af",
+              "__enabled": true,
+              "Flags": 0,
+              "__version": 1,
+              "AnimationCurve": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "in": 0,
+                  "out": 0,
+                  "mode": "Mirrored"
+                },
+                {
+                  "x": 0.5,
+                  "y": 1,
+                  "in": 0,
+                  "out": 0,
+                  "mode": "Mirrored"
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "in": 0,
+                  "out": 0,
+                  "mode": "Mirrored"
+                }
+              ],
+              "AnimationDuration": 2,
+              "AnimationEnabled": false,
+              "AnimationGradient": {
+                "blend": "Linear",
+                "color": [
+                  {
+                    "t": 0.5,
+                    "c": "1,1,1,1"
+                  }
+                ],
+                "alpha": []
+              },
+              "AnimationPattern": "Flicker",
+              "AnimationSpeed": 1,
+              "AnimationTimeOffset": 0,
+              "Attenuation": 1,
+              "BakeLightIndex": -1,
+              "ConeInner": 30,
+              "ConeOuter": 65,
+              "Contribution": "Diffuse, Specular, Transmissive",
+              "Cookie": null,
+              "FogMode": "Enabled",
+              "FogStrength": 1,
+              "Intensity": 1,
+              "LightColor": "0.78,2.28,6,6",
+              "MixedShadows": false,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Radius": 450,
+              "ShadowBias": 0,
+              "ShadowHardness": 0,
+              "Shadows": true,
+              "Temperature": 6500
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "14951cc1-0624-42a0-8eca-a458c469c7a5",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Ambient",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.AmbientLight",
+              "__guid": "090334d1-709f-4d78-a2a3-63177320f895",
+              "__enabled": true,
+              "Flags": 0,
+              "Color": "0.035,0.045,0.065,1",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "36ee1598-abf9-48cd-b565-4deffa589fe5",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Scene Information",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SceneInformation",
+          "__guid": "62d168ae-77fd-421f-93a6-7e35323f1ef5",
+          "__enabled": true,
+          "Flags": 0,
+          "Author": null,
+          "Changes": null,
+          "Description": "External graph playback with wave, walk and shadowboxing actions. The parent graph controls blending.",
+          "Group": "AnimGraph",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SceneTags": "",
+          "Title": "External Graph Playback",
+          "Version": null
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "cdd0a685-ae85-461d-a384-ccd3f9af98f6",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Return To Menu",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "ReturnToMenu",
+          "__guid": "7f85e9e5-f6b7-4dca-9730-ed60273c7478",
+          "__enabled": true,
+          "Flags": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null
+        }
+      ],
+      "Children": []
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "PhysicsMode": "Physics3D",
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {
+      "Title": "External Graph Playback",
+      "Description": "External graph playback with wave, walk and shadowboxing actions. The parent graph controls blending.",
+      "Group": "AnimGraph"
+    },
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": true,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "ExcludedBodies": "",
+      "IncludedBodies": "",
+      "DeferGeneration": false,
+      "CustomBounds": false
+    },
+    "GameObjectSystems": {
+      "Sandbox.Clutter.ClutterGridSystem": {
+        "Storage": {
+          "$blob": "64db792e-5935-8fbc-8cfa-050cd49fa7fd",
+          "$refs": []
+        }
+      },
+      "Sandbox.SelectionSetsSystem": {
+        "Data": {
+          "SelectionSets": []
+        }
+      }
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": "External Graph Playback",
+  "Description": "External graph playback with wave, walk and shadowboxing actions. The parent graph controls blending.",
+  "__references": [],
+  "__version": 3
+}

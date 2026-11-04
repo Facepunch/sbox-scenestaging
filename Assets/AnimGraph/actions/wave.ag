@@ -1,0 +1,42 @@
+{
+  "Version": 1,
+  "nodes": [
+    {
+      "_class": "PoseResultNode",
+      "Pose": {
+        "Identifier": "5b1716a1-55a3-44c7-87c4-21a117d86017",
+        "Output": "Result"
+      },
+      "Identifier": "cc6b5acb-c1a4-4dbd-987d-54b8ea660796",
+      "Position": "320,0",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "AnimationClipNode",
+      "Loop": false,
+      "SampleRootMotion": false,
+      "GraphEvents": [],
+      "PlayInReverse": {
+        "Identifier": null,
+        "Output": null
+      },
+      "ResetTime": {
+        "Identifier": null,
+        "Output": null
+      },
+      "DefaultVariationData": {
+        "AnimationName": "models/citizen_human/animations/clips/AvatarMenu_Entry_Wave_01.anim",
+        "SpeedMultiplier": 1,
+        "StartSyncEventOffset": 0
+      },
+      "Overrides": [],
+      "Identifier": "5b1716a1-55a3-44c7-87c4-21a117d86017",
+      "Position": "0,0",
+      "HandleOffsets": {}
+    }
+  ],
+  "Model": "models/citizen_human/human.vmdl",
+  "Skeleton": "models/citizen_human/animgraphs/human.skel",
+  "parameters": [],
+  "virtualParameters": []
+}

@@ -1,0 +1,75 @@
+@namespace Sandbox
+@using System
+@using System.IO
+@using Sandbox
+@using Sandbox.Animation
+@using Sandbox.UI
+@inherits PanelComponent
+
+<root>
+	<div class="heading">
+		<div class="eyebrow">AG2 ANIMATION EXAMPLE</div>
+		<div class="title">The replacement for Direct Playback.</div>
+		<div class="subtitle">This replaces Direct Playback from AG1. Connect an external graph to a slot in your main animation graph.</div>
+		<div class="explanation">It's a normal animation graph, with the same nodes and features. The main graph handles the blending.</div>
+		@if ( Player.IsValid() )
+		{
+			<div class="graph-flow">
+				<div class="graph main-graph">
+					<div class="graph-label">MAIN GRAPH</div>
+					<div>@Path.GetFileName(Player.Renderer.Animation.Graph.ResourcePath)</div>
+				</div>
+				<div class="connection"><div>Slot: action</div><div class="arrow">&larr;</div></div>
+				<div class="graph external-graph @(Player.Connected ? "connected" : "")">
+					<div class="graph-label">EXTERNAL GRAPH</div>
+					<div>@(Player.Connected ? Path.GetFileName(Player.PlayingGraph.ResourcePath) : "Not connected")</div>
+				</div>
+			</div>
+		}
+	</div>
+	@if ( Player.IsValid() )
+	{
+		<div class="controls">
+			<div class="buttons">
+				<button onclick=@(() => Play(Wave, true))><div>Wave</div><div class="detail">@Path.GetFileName(Wave.ResourcePath) (one shot)</div></button>
+				<button onclick=@(() => Play(Walk, false))><div>Walk</div><div class="detail">@Path.GetFileName(Walk.ResourcePath) (looping)</div></button>
+				<button class="featured" onclick=@(() => Play(Shadowboxing, false))><div>Shadowboxing</div><div class="detail">@Path.GetFileName(Shadowboxing.ResourcePath) (state machine)</div></button>
+				<button class="stop" onclick=@Player.Stop>Stop</button>
+			</div>
+			@if ( Player.TryGetPlaybackInfo( out var timing ) )
+			{
+				<div class="status"><div>Playing @Path.GetFileName(Player.PlayingGraph.ResourcePath)</div><div>Normalized time: @timing.NormalizedTime.ToString( "0.00" )</div></div>
+				<div class="progress"><div style="width: @((timing.NormalizedTime * 100).ToString("0", System.Globalization.CultureInfo.InvariantCulture))%;"></div></div>
+			}
+			else
+			{
+				<div class="status">Idle - no external graph connected.</div>
+				<div class="progress"></div>
+			}
+		</div>
+	}
+</root>
+
+@code
+{
+	[Property] public NpcActionPlayer Player { get; set; }
+	[Property] public Graph Wave { get; set; }
+	[Property] public Graph Walk { get; set; }
+	[Property] public Graph Shadowboxing { get; set; }
+
+	public void Play( Graph graph, bool returnToIdle )
+	{
+		Player.ActionGraph = graph;
+		Player.ReturnToIdleOnCompletion = returnToIdle;
+		Player.Play();
+	}
+
+	protected override int BuildHash()
+	{
+		if ( !Player.IsValid() )
+			return 0;
+
+		var connected = Player.TryGetPlaybackInfo( out var timing );
+		return HashCode.Combine( connected, Player.PlayingGraph, (int)(timing.NormalizedTime * 100) );
+	}
+}

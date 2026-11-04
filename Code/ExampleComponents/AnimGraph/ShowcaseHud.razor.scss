@@ -1,0 +1,33 @@
+ShowcaseHud {
+	position: absolute;
+	inset: 0;
+	color: #eef4fa;
+	font-family: Poppins;
+	font-weight: 400;
+	pointer-events: none;
+
+	.heading { position: absolute; top: 40px; width: 100%; align-items: center; flex-direction: column; }
+	.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 3px; color: #87cfc4; }
+	.title { font-size: 48px; font-weight: 700; margin-top: 6px; }
+	.subtitle { color: #b7c8d8; font-size: 15px; max-width: 1100px; text-align: center; }
+	.explanation { color: #a7bacc; font-size: 13px; margin-top: 6px; text-align: center; }
+	.graph-flow { margin-top: 20px; align-items: center; gap: 16px; }
+	.graph { flex-direction: column; align-items: center; padding: 12px 20px; border: 1px solid #44657c; border-radius: 8px; background-color: #13202dee; font-size: 15px; }
+	.graph-label { font-size: 9px; letter-spacing: 1px; color: #9ab9d1; margin-bottom: 5px; }
+	.external-graph { border-color: #675740; }
+	.external-graph.connected { border-color: #db9953; background-color: #30251bee; }
+	.external-graph .graph-label { color: #d7b18b; }
+	.connection { flex-direction: column; align-items: center; color: #b2c7d9; font-size: 11px; }
+	.arrow { font-size: 30px; }
+	.controls { position: absolute; bottom: 40px; left: 50%; width: 800px; transform: translateX(-50%); flex-direction: column; padding: 22px; background-color: #101923f5; border: 1px solid #304554; border-radius: 12px; }
+	.buttons { gap: 12px; }
+	button { pointer-events: all; cursor: pointer; flex: 1; background-color: #263b4e; border: 1px solid #486478; padding: 14px 18px; border-radius: 7px; flex-direction: column; justify-content: center; font-size: 18px; font-weight: 600; }
+	button:hover { background-color: #3a566e; border-color: #90b4d5; }
+	.detail { font-size: 11px; font-weight: 400; color: #adc0d0; margin-top: 4px; }
+	.featured { background-color: #3c3828; border-color: #8b784c; flex-grow: 1.4; }
+	.featured:hover { background-color: #5b5033; }
+	.stop { flex-grow: 0.6; align-items: center; background-color: #202b38; }
+	.status { justify-content: space-between; margin: 18px 0 10px 0; color: #a7bacc; font-size: 12px; }
+	.progress { height: 3px; width: 100%; background-color: #34495a; }
+	.progress > div { height: 100%; background-color: #7adecc; }
+}
