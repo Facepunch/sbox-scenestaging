@@ -1,0 +1,20 @@
+OneShotHud {
+	position: absolute;
+	inset: 0;
+	color: #eef4fa;
+	font-family: Poppins;
+	pointer-events: none;
+
+	.heading { position: absolute; top: 40px; width: 100%; align-items: center; flex-direction: column; }
+	.eyebrow { font-size: 12px; letter-spacing: 3px; color: #87cfc4; }
+	.title { font-size: 44px; font-weight: 700; margin-top: 6px; }
+	.subtitle { color: #b7c8d8; font-size: 16px; }
+	.flow { margin-top: 20px; align-items: center; gap: 18px; }
+	.state { padding: 12px 24px; border: 1px solid #44657c; border-radius: 8px; background-color: #13202dee; font-size: 18px; }
+	.condition { font-size: 13px; color: #87cfc4; }
+	.controls { position: absolute; bottom: 40px; left: 50%; width: 720px; transform: translateX(-50%); flex-direction: column; align-items: center; padding: 22px; background-color: #101923f5; border: 1px solid #304554; border-radius: 12px; }
+	button { pointer-events: all; cursor: pointer; background-color: #263b4e; border: 1px solid #486478; padding: 14px 36px; border-radius: 7px; font-size: 20px; font-weight: 600; margin-bottom: 14px; }
+	button:hover { background-color: #3a566e; border-color: #90b4d5; }
+	.explanation { font-size: 14px; color: #b7c8d8; margin-top: 4px; }
+	.note { font-size: 13px; color: #87cfc4; margin-top: 10px; }
+}

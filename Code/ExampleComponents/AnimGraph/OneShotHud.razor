@@ -1,0 +1,30 @@
+@namespace Sandbox
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+<root>
+	<div class="heading">
+		<div class="eyebrow">AG2 ANIMATION EXAMPLE</div>
+		<div class="title">One-shot animations</div>
+		<div class="subtitle">A bool starts the animation. The graph decides when it finishes.</div>
+		<div class="flow">
+			<div class="state">Idle</div>
+			<div class="condition">press = true &rarr;</div>
+			<div class="state">One Shot</div>
+			<div class="condition">State Completed &rarr;</div>
+			<div class="state">Idle</div>
+		</div>
+	</div>
+	<div class="controls">
+		<button onclick=@Player.Play>Play One Shot</button>
+		<div class="explanation">Play() queues a bool pulse for one animation update, then clears it.</div>
+		<div class="explanation">The clip does not loop. State Completed blends back to Idle.</div>
+		<div class="note">Clearing the bool does not stop the animation.</div>
+	</div>
+</root>
+
+@code
+{
+	[Property] public OneShotAnimation Player { get; set; }
+}
