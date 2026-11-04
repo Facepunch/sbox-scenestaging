@@ -1,0 +1,33 @@
+@namespace Sandbox
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+<root>
+	<div class="heading">
+		<div class="eyebrow">AG2 ANIMATION EXAMPLE</div>
+		<div class="title">Blend, don't switch</div>
+		<div class="subtitle">One float blends between neighboring poses in a Blend 1D node.</div>
+		<div class="flow">
+			<div class="state">Idle: 0</div>
+			<div class="condition">&harr;</div>
+			<div class="state">Walk: 0.5</div>
+			<div class="condition">&harr;</div>
+			<div class="state">Run: 1</div>
+		</div>
+	</div>
+	<div class="controls">
+		<div class="value">Speed: @Player.Speed.ToString("0.00")</div>
+		<SliderControl Value:bind="@Player.Speed" Min="@(0)" Max="@(1)" Step="@(0.01f)" />
+		<div class="explanation">Drag the slider. At 0.25, Idle and Walk contribute equally.</div>
+		<div class="explanation">C# only sets speed; the graph handles pose blending and cycle synchronization.</div>
+		<div class="note">This is an in-place animation demo. Moving the character is separate.</div>
+	</div>
+</root>
+
+@code
+{
+	[Property] public LocomotionBlendExample Player { get; set; }
+
+	protected override int BuildHash() => Player.Speed.GetHashCode();
+}

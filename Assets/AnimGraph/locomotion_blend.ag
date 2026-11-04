@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "nodes": [
+    {
+      "_class": "PoseResultNode",
+      "Pose": {
+        "Identifier": "12d07473-f364-413d-a869-5648adf990a0",
+        "Output": "Result"
+      },
+      "Identifier": "9a5895c9-d6cc-4146-93f8-a2d996993c13",
+      "Position": "960,0",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "FloatParameterNode",
+      "ParameterIdentifier": "4f4df8ed-123e-4e86-ac8f-8f00c3c79972",
+      "ParameterName": "speed",
+      "Identifier": "44ef36d8-74b3-49df-b86b-a447db952c3d",
+      "Position": "0,0",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "PoseGroupNode",
+      "Name": "Human eye correction",
+      "Contents": {
+        "Version": 1,
+        "nodes": [
+          {
+            "_class": "PoseResultNode",
+            "Pose": {
+              "Identifier": "ff10b920-b09c-4409-9353-7446bcf8c8fe",
+              "Output": "Result"
+            },
+            "Identifier": "ff12bcc1-6088-4dab-ae5d-2747dba07751",
+            "Position": "960,0",
+            "HandleOffsets": {}
+          },
+          {
+            "_class": "ReferencePoseNode",
+            "Identifier": "dec0da4d-4bad-47a1-bbb6-7221ca033182",
+            "Position": "0,130",
+            "HandleOffsets": {}
+          },
+          {
+            "_class": "BoneMaskNode",
+            "BoneName": "EyeAM",
+            "DefaultWeight": 1,
+            "DefaultVariationData": {
+              "MaskOverride": ""
+            },
+            "Overrides": [],
+            "Identifier": "26a86144-4175-4c90-bdb0-adea8b714788",
+            "Position": "0,260",
+            "HandleOffsets": {}
+          },
+          {
+            "_class": "LocalLayerNode",
+            "Input": {
+              "Identifier": "dec0da4d-4bad-47a1-bbb6-7221ca033182",
+              "Output": "Result"
+            },
+            "Weight": {
+              "Identifier": null,
+              "Output": null
+            },
+            "RootMotionWeight": {
+              "Identifier": null,
+              "Output": null
+            },
+            "BoneMask": {
+              "Identifier": "26a86144-4175-4c90-bdb0-adea8b714788",
+              "Output": "Mask"
+            },
+            "BlendMode": "Overlay",
+            "IsSynchronized": false,
+            "IgnoreEvents": true,
+            "Identifier": "7a6ce6e9-3d8e-49e6-9baa-39d5f5a0aec4",
+            "Position": "320,0",
+            "HandleOffsets": {}
+          },
+          {
+            "_class": "LayerBlendNode",
+            "Base": {
+              "Identifier": "12af8ed1-da8d-4fce-a26e-695a5cdd31ff",
+              "Output": "Result"
+            },
+            "Layers": [
+              {
+                "Identifier": "7a6ce6e9-3d8e-49e6-9baa-39d5f5a0aec4",
+                "Output": "Layer"
+              }
+            ],
+            "OnlySampleBaseRootMotion": true,
+            "Identifier": "ff10b920-b09c-4409-9353-7446bcf8c8fe",
+            "Position": "640,0",
+            "HandleOffsets": {}
+          },
+          {
+            "_class": "GroupInputNode",
+            "Name": "Pose",
+            "ValueType": "Pose",
+            "Source": {
+              "Identifier": "9c22f8d8-341e-4282-ad67-0aec5c7b0a45",
+              "Output": "Result"
+            },
+            "Identifier": "12af8ed1-da8d-4fce-a26e-695a5cdd31ff",
+            "Position": "0,0",
+            "HandleOffsets": {}
+          }
+        ]
+      },
+      "Identifier": "12d07473-f364-413d-a869-5648adf990a0",
+      "Position": "640,0",
+      "HandleOffsets": {}
+    },
+    {
+      "_class": "Blend1DNode",
+      "Parameter": {
+        "Identifier": "44ef36d8-74b3-49df-b86b-a447db952c3d",
+        "Output": "Value"
+      },
+      "Points": [
+        {
+          "Name": "Idle",
+          "Value": 0,
+          "Graph": {
+            "Version": 1,
+            "nodes": [
+              {
+                "_class": "PoseResultNode",
+                "Pose": {
+                  "Identifier": "507fa6ee-7c4d-4bf6-9373-395fcc8f5962",
+                  "Output": "Result"
+                },
+                "Identifier": "059665ed-d739-4181-8bae-41715e619611",
+                "Position": "320,0",
+                "HandleOffsets": {}
+              },
+              {
+                "_class": "AnimationClipNode",
+                "Loop": true,
+                "SampleRootMotion": false,
+                "GraphEvents": [],
+                "PlayInReverse": {
+                  "Identifier": null,
+                  "Output": null
+                },
+                "ResetTime": {
+                  "Identifier": null,
+                  "Output": null
+                },
+                "DefaultVariationData": {
+                  "AnimationName": "models/citizen_human/animations/clips/IdlePose_Default.anim",
+                  "SpeedMultiplier": 1,
+                  "StartSyncEventOffset": 0
+                },
+                "Overrides": [],
+                "Identifier": "507fa6ee-7c4d-4bf6-9373-395fcc8f5962",
+                "Position": "0,0",
+                "HandleOffsets": {}
+              }
+            ]
+          }
+        },
+        {
+          "Name": "Walk",
+          "Value": 0.5,
+          "Graph": {
+            "Version": 1,
+            "nodes": [
+              {
+                "_class": "PoseResultNode",
+                "Pose": {
+                  "Identifier": "2913e0c6-77e7-472f-91f9-19a9af8d0dcf",
+                  "Output": "Result"
+                },
+                "Identifier": "18bb1eb2-473d-4a52-839d-25669060cf29",
+                "Position": "320,0",
+                "HandleOffsets": {}
+              },
+              {
+                "_class": "AnimationClipNode",
+                "Loop": true,
+                "SampleRootMotion": false,
+                "GraphEvents": [],
+                "PlayInReverse": {
+                  "Identifier": null,
+                  "Output": null
+                },
+                "ResetTime": {
+                  "Identifier": null,
+                  "Output": null
+                },
+                "DefaultVariationData": {
+                  "AnimationName": "models/citizen_human/animations/clips/walk_forward.anim",
+                  "SpeedMultiplier": 1,
+                  "StartSyncEventOffset": 0
+                },
+                "Overrides": [],
+                "Identifier": "2913e0c6-77e7-472f-91f9-19a9af8d0dcf",
+                "Position": "0,0",
+                "HandleOffsets": {}
+              }
+            ]
+          }
+        },
+        {
+          "Name": "Run",
+          "Value": 1,
+          "Graph": {
+            "Version": 1,
+            "nodes": [
+              {
+                "_class": "PoseResultNode",
+                "Pose": {
+                  "Identifier": "1b2c4649-f17f-4f4b-8a47-72eb25c40f5b",
+                  "Output": "Result"
+                },
+                "Identifier": "22ce2a1f-ef3d-4882-adcc-754bd79e4efd",
+                "Position": "320,0",
+                "HandleOffsets": {}
+              },
+              {
+                "_class": "AnimationClipNode",
+                "Loop": true,
+                "SampleRootMotion": false,
+                "GraphEvents": [],
+                "PlayInReverse": {
+                  "Identifier": null,
+                  "Output": null
+                },
+                "ResetTime": {
+                  "Identifier": null,
+                  "Output": null
+                },
+                "DefaultVariationData": {
+                  "AnimationName": "models/citizen_human/animations/clips/run_forward.anim",
+                  "SpeedMultiplier": 1,
+                  "StartSyncEventOffset": 0
+                },
+                "Overrides": [],
+                "Identifier": "1b2c4649-f17f-4f4b-8a47-72eb25c40f5b",
+                "Position": "0,0",
+                "HandleOffsets": {}
+              }
+            ]
+          }
+        }
+      ],
+      "Loop": true,
+      "Identifier": "9c22f8d8-341e-4282-ad67-0aec5c7b0a45",
+      "Position": "320,0",
+      "HandleOffsets": {}
+    }
+  ],
+  "Model": "models/citizen_human/human.vmdl",
+  "Skeleton": "models/citizen_human/animgraphs/human.skel",
+  "parameters": [
+    {
+      "Identifier": "4f4df8ed-123e-4e86-ac8f-8f00c3c79972",
+      "Type": "Float",
+      "Name": "speed",
+      "Group": "",
+      "RuntimeDefaultFloat": 0,
+      "RuntimeDefaultBool": false,
+      "RuntimeDefaultID": "",
+      "RuntimeDefaultVector": "0,0,0",
+      "DefaultFloat": 0,
+      "Min": 0,
+      "Max": 1,
+      "DefaultBool": false,
+      "DefaultID": "",
+      "EnumTypeName": "",
+      "ExpectedValues": [],
+      "ResolvedOptions": [],
+      "DefaultVector": "0,0,0",
+      "PreviewStartTargetIsSet": false,
+      "PreviewStartTargetIsBone": false,
+      "PreviewStartBone": ""
+    }
+  ],
+  "virtualParameters": []
+}

@@ -1,0 +1,37 @@
+@namespace Sandbox
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+<root>
+	<div class="heading">
+		<div class="eyebrow">AG2 ANIMATION EXAMPLE</div>
+		<div class="title">Many animations, one graph</div>
+		<div class="subtitle">An enum chooses which clip an ID Based Selector plays.</div>
+		<div class="flow">
+			<div class="state">Idle</div>
+			<div class="condition">press &rarr;</div>
+			<div class="state">Selected clip</div>
+			<div class="condition">State Completed &rarr;</div>
+			<div class="state">Idle</div>
+		</div>
+	</div>
+	<div class="controls">
+		<div class="buttons">
+			<button class="@(Player.Selected == AnimationChoice.Wave ? "selected" : "")" onclick=@(() => Player.Selected = AnimationChoice.Wave)>Wave</button>
+			<button class="@(Player.Selected == AnimationChoice.Examine ? "selected" : "")" onclick=@(() => Player.Selected = AnimationChoice.Examine)>Examine</button>
+			<button class="@(Player.Selected == AnimationChoice.Fidget ? "selected" : "")" onclick=@(() => Player.Selected = AnimationChoice.Fidget)>Fidget</button>
+			<button class="play" onclick=@Player.Play>Play</button>
+		</div>
+		<div class="explanation">Choose a clip, then Play. C# sends its enum name as an ID and pulses press.</div>
+		<div class="explanation">The selector reads the ID when its state starts, not continuously.</div>
+		<div class="note">Let the current clip finish before pressing Play again. No graph per clip needed.</div>
+	</div>
+</root>
+
+@code
+{
+	[Property] public AnimationSelectorExample Player { get; set; }
+
+	protected override int BuildHash() => (int)Player.Selected;
+}

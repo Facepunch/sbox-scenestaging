@@ -1,0 +1,30 @@
+@namespace Sandbox
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+<root>
+	<div class="heading">
+		<div class="eyebrow">AG2 ANIMATION EXAMPLE</div>
+		<div class="title">One body, two animations</div>
+		<div class="subtitle">Keep walking while a masked one-shot controls the upper body.</div>
+		<div class="flow">
+			<div class="state">Walking base</div>
+			<div class="condition">+</div>
+			<div class="state">Upper-body wave</div>
+			<div class="condition">&rarr;</div>
+			<div class="state">Layer Blend</div>
+		</div>
+	</div>
+	<div class="controls">
+		<button class="play" onclick=@Player.Play>Wave while walking</button>
+		<div class="explanation">The walking clip keeps running underneath the action state machine.</div>
+		<div class="explanation">The upper_body mask limits the wave to the torso and arms, leaving the legs walking.</div>
+		<div class="note">State Completed fades the action layer out. It never replaces the walking base.</div>
+	</div>
+</root>
+
+@code
+{
+	[Property] public OneShotAnimation Player { get; set; }
+}
